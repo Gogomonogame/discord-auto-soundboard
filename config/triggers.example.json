@@ -4,7 +4,7 @@
   "volume": 0.6,
   "ignoreBotSelfAudio": true,
   "triggers": {
-    "кринж": "cringe.mp3",
-    "брух": "bruh.mp3"
+    "абонент": "abonent.mp3",
+    "тротил": "trotil.ogg"
   }
 }

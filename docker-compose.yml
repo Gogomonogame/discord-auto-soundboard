@@ -1,0 +1,21 @@
+services:
+  discord-soundboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: discord-auto-soundboard
+    restart: unless-stopped
+    env_file:
+      - .env
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
+    volumes:
+      - ./models:/app/models:ro
+      - ./sounds:/app/sounds:ro
+      - ./config:/app/config
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
